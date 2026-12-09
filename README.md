@@ -26,3 +26,13 @@ This project was an excellent exercise in building a "State Machine." It taught 
 A huge thank you to [KhalidLab007](https://github.com/KhalidLab007) for providing the excellent CSS design and layout for this calculator.
 
 [Link to original repository](https://github.com/KhalidLab007/Responsive-calculator-/)
+
+## 📸 Screenshots
+
+### Desktop View
+
+![Desktop View](./screenshots/desktop.png)
+
+### Mobile View
+
+![Mobile View](./screenshots/mobile.png)
